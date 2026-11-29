@@ -115,11 +115,11 @@ Narzędzia, których sami używamy w projektach klientów. Darmowe, na licencji 
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
       <a href="https://github.com/mscode-pl/feed-lint">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mscode-pl/feed-lint/master/.github/banner-dark.svg">
-          <img src="https://raw.githubusercontent.com/mscode-pl/feed-lint/master/.github/banner-light.svg" alt="feed-lint" width="49%">
+          <img src="https://raw.githubusercontent.com/mscode-pl/feed-lint/master/.github/banner-light.svg" alt="feed-lint" width="100%">
         </picture>
       </a>
       <h4><a href="https://github.com/mscode-pl/feed-lint">feed-lint</a></h4>
@@ -128,6 +128,20 @@ Narzędzia, których sami używamy w projektach klientów. Darmowe, na licencji 
       <a href="https://www.npmjs.com/package/@mscode-pl/feed-lint"><img src="https://badges.mscode.pl/npm/v/@mscode-pl/feed-lint" alt="npm"></a>
       <a href="https://www.npmjs.com/package/@mscode-pl/feed-lint"><img src="https://badges.mscode.pl/npm/dm/@mscode-pl/feed-lint" alt="Pobrania"></a>
       <a href="https://github.com/mscode-pl/feed-lint"><img src="https://badges.mscode.pl/github/stars/mscode-pl/feed-lint" alt="Gwiazdki"></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/mscode-pl/agent-skills">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mscode-pl/agent-skills/master/.github/banner-dark.svg">
+          <img src="https://raw.githubusercontent.com/mscode-pl/agent-skills/master/.github/banner-light.svg" alt="Agent Skills" width="100%">
+        </picture>
+      </a>
+      <h4><a href="https://github.com/mscode-pl/agent-skills">agent-skills</a></h4>
+      <p>Skille dla Claude Code, Codex i Cursora. email-design buduje maile, które wyglądają dobrze w Outlooku i Gmailu, i sprawdza je email-lintem. polish-copy pilnuje polskich tekstów: wołacza, formy neutralnej, odmiany liczebników i formatów kwot.</p>
+      <p><code>npx skills add mscode-pl/agent-skills</code></p>
+      <a href="https://github.com/mscode-pl/agent-skills/actions/workflows/ci.yml"><img src="https://badges.mscode.pl/github/actions/mscode-pl/agent-skills/ci.yml?branch=master&label=checks" alt="Testy"></a>
+      <a href="https://github.com/mscode-pl/agent-skills"><img src="https://badges.mscode.pl/github/stars/mscode-pl/agent-skills" alt="Gwiazdki"></a>
+      <a href="https://github.com/mscode-pl/agent-skills/blob/master/LICENSE"><img src="https://badges.mscode.pl/github/license/mscode-pl/agent-skills" alt="Licencja"></a>
     </td>
   </tr>
 </table>
